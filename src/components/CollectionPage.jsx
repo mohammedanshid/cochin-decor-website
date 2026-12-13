@@ -6,9 +6,12 @@ import CurtainModal from './CurtainModal';
 import FloatingWhatsApp from './FloatingWhatsApp';
 import Footer from './Footer';
 
-export default function CollectionPage({ onBackToHome, onEnquireStyle }) {
+export default function CollectionPage({ initialSelectedId = null, onBackToHome, onEnquireStyle }) {
   const [activeFilter, setActiveFilter] = useState('ALL');
-  const [selectedCurtain, setSelectedCurtain] = useState(null);
+  const [selectedCurtain, setSelectedCurtain] = useState(() => {
+    if (!initialSelectedId) return null;
+    return CURTAIN_COLLECTIONS.find((c) => c.id === initialSelectedId) || null;
+  });
   const [hoveredCard, setHoveredCard] = useState(null);
 
   // Scroll to top upon entering the collection page
@@ -152,7 +155,7 @@ export default function CollectionPage({ onBackToHome, onEnquireStyle }) {
 
                   {/* Badge / Category index */}
                   <div className="curtain-card-badge absolute top-3 left-3 px-2.5 py-1 text-[10px] font-mono tracking-widest border">
-                    0{index + 1}
+                    {String(index + 1).padStart(2, '0')}
                   </div>
                 </div>
 

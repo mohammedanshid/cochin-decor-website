@@ -23,6 +23,7 @@ function App() {
   const [currentView, setCurrentView] = useState(() => {
     return window.location.pathname.startsWith('/collection') ? 'collection' : 'home';
   });
+  const [selectedCollectionId, setSelectedCollectionId] = useState(null);
 
   // Handle browser back/forward buttons
   useEffect(() => {
@@ -55,13 +56,15 @@ function App() {
     return () => window.removeEventListener('popstate', handlePopState);
   }, []);
 
-  const navigateToCollection = (_selectedId = null) => {
+  const navigateToCollection = (selectedId = null) => {
+    setSelectedCollectionId(typeof selectedId === 'string' ? selectedId : null);
     window.history.pushState({}, '', '/collection');
     setCurrentView('collection');
     window.scrollTo({ top: 0, behavior: 'instant' });
   };
 
   const navigateToHome = (targetHash = '#about') => {
+    setSelectedCollectionId(null);
     window.history.pushState({}, '', '/');
     setCurrentView('home');
     if (targetHash) {
@@ -145,6 +148,8 @@ function App() {
   if (currentView === 'collection') {
     return (
       <CollectionPage
+        key={selectedCollectionId || 'collection-root'}
+        initialSelectedId={selectedCollectionId}
         onBackToHome={() => navigateToHome('#about')}
         onEnquireStyle={(style) => scrollToConsultation(style)}
       />
@@ -180,8 +185,8 @@ function App() {
         {/* Sliding Image Marquee showing Recent Work & Completed Installations */}
         <RecentWorkMarquee />
 
-        {/* Modern Blinds & Automated Shading Solutions (Horizontal scroll on mobile) */}
-        <ModernBlinds onSelectSolution={(sol) => scrollToConsultation(sol)} />
+        {/* Modern Blinds & Automated Shading Solutions (Stacked landscape banners) */}
+        <ModernBlinds onSelectSolution={(id) => navigateToCollection(id)} />
 
         {/* Why Choose Cochin Decor — Stacking Cards with Title & Subtitle only */}
         <WhyChooseUs onBookConsultation={() => scrollToConsultation()} />

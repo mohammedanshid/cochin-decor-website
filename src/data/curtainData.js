@@ -93,49 +93,77 @@ export const CURTAIN_COLLECTIONS = [
     details: "Sustainably sourced basswood slats kiln-dried and UV-lacquered to resist humidity warping. Coordinates effortlessly with teak interiors, timber joinery, and brass hardware.",
     image: "/images/catalog/wooden-blinds.jpg",
     features: ["Kiln-Dried Timber Slats", "UV Moisture Shield", "Matched Valance Fascia"]
+  },
+  {
+    id: "automated-curtains",
+    title: "Automated Curtains",
+    category: "CURTAIN SOLUTIONS",
+    tagline: "Smart motorized control",
+    description: "Smart motorized control engineered for effortless operation via remote, wall switch, or smart home automation.",
+    details: "Whisper-quiet motorized track systems integrated with handheld remotes, smartphone apps, Alexa, Google Home, and Apple HomeKit. Ideal for tall living room openings, floor-to-ceiling panes, and master suites.",
+    image: "/images/catalog/automated-curtains.jpg",
+    features: ["Whisper-Quiet Motor", "Remote & App Control", "Smart Home Integration"]
+  },
+  {
+    id: "pvc-outdoor-blinds",
+    title: "PVC Outdoor Blinds",
+    category: "MODERN BLINDS",
+    tagline: "Weather resistant outdoor coverage",
+    description: "Weather resistant outdoor coverage protecting balconies, patios, and sit-outs from monsoon rain and harsh glare.",
+    details: "Built from heavy-duty architectural PVC weave with stainless anchorage and wind-resistant guide channels. Shields outdoor seating and verandas against heavy Kerala monsoon rain, tropical heat, and dust while maintaining airflow.",
+    image: "/images/catalog/pvc-outdoor-blinds.jpg",
+    features: ["All-Weather Monsoon Shield", "UV Fade Resistant Weave", "Heavy-Duty Pulley System"]
+  },
+  {
+    id: "hospital-curtains",
+    title: "Hospital Curtains",
+    category: "CURTAIN SOLUTIONS",
+    tagline: "Professional privacy solutions",
+    description: "Professional privacy solutions featuring antibacterial cubicle fabrics and integral ventilation mesh headers.",
+    details: "Medical-grade flame-retardant and antimicrobial cubicle drapery suspended from curved aluminum ceiling tracks. Engineered with breathable top mesh to preserve air-conditioning circulation and sprinkler compliance across wards.",
+    image: "/images/catalog/hospital-curtains.jpg",
+    features: ["Antimicrobial Medical Fabric", "Breathable Top Mesh", "Curved Ceiling Track"]
+  },
+  {
+    id: "roller-eco-blackout",
+    title: "Roller Eco Blackout",
+    category: "MODERN BLINDS",
+    tagline: "Complete blackout protection",
+    description: "Complete blackout protection combining eco-certified opaque fabric with an energy-saving thermal backing.",
+    details: "High-density blackout roller fabric blocks 100% of external light while significantly reducing solar heat gain. Clean weighted bottom bar and durable clutch chain ensure crisp alignment for bedrooms and media rooms.",
+    image: "/images/catalog/roller-eco-blackout.jpg",
+    features: ["100% Light Blockout", "Eco-Certified Thermal Backing", "Weighted Bottom Rail"]
   }
 ];
 
 export const BLINDS_SOLUTIONS = [
   {
     number: "01",
-    title: "ROLLER & ZEBRA BLINDS",
-    category: "BLINDS",
-    shortSummary: "Zebra, Roller, Roman, Honeycomb, Venetian.",
-    description: "Modern window blinds offering a stylish approach to privacy and precise light management.",
-    details: "Alternating translucent and opaque horizontal bands allow you to transition effortlessly between filtered daylight and complete privacy with a gentle pull or tap.",
-    image: "https://images.unsplash.com/photo-1609423433459-a65b330ef5da?auto=format&fit=crop&w=1000&q=85",
-    tag: "Light Filtration"
+    id: "automated-curtains",
+    title: "Automated Curtains",
+    tagline: "Smart motorized control",
+    image: "/images/solutions/automated-curtains.jpg"
   },
   {
     number: "02",
-    title: "ROMAN & VENETIAN BLINDS",
-    category: "WOOD & FABRIC",
-    shortSummary: "Natural wood Venetian slats & artisanal Roman cascades.",
-    description: "Elegant and functional window coverings designed to complement contemporary interiors.",
-    details: "Classic horizontal soft fabric cascades in Roman blinds, alongside moisture-resistant aluminum and natural wood Venetian slats perfect for tropical Kerala living spaces.",
-    image: "https://images.unsplash.com/photo-1674766325986-2c577ca1957e?auto=format&fit=crop&w=1000&q=85",
-    tag: "Crafted Folds"
+    id: "pvc-outdoor-blinds",
+    title: "PVC Outdoor Blinds",
+    tagline: "Weather resistant outdoor coverage",
+    image: "/images/solutions/pvc-outdoor-blinds.jpg"
   },
   {
     number: "03",
-    title: "AUTOMATED BLINDS & TRACKS",
-    category: "AUTOMATION",
-    shortSummary: "Whisper-quiet motorized window shading with smart home integration.",
-    description: "Experience convenient window control with modern motorized curtain and blind systems.",
-    details: "Whisper-quiet motorized tracks integrated with your smartphone, home automation (Alexa, Google Home, Apple HomeKit), or elegant wall remotes. Open your double-height curtains with ease.",
-    image: "https://images.unsplash.com/photo-1598928506311-c55ded91a20c?auto=format&fit=crop&w=1000&q=85",
-    tag: "Smart Motorization"
+    id: "hospital-curtains",
+    title: "Hospital Curtains",
+    tagline: "Professional privacy solutions",
+    image: "/images/solutions/hospital-curtains.jpg"
   },
   {
     number: "04",
-    title: "ARCHITECTURAL CURTAINS",
-    category: "CURTAINS",
-    shortSummary: "Cloth curtains & sheer voiles tailored for Kerala homes.",
-    description: "Bespoke drapery engineered with weighted corner hems for flawless drape.",
-    details: "Custom S-fold wave drapes and pinch pleats crafted from Belgian linens and multi-pass blackout fabrics, tailored to floor-to-ceiling architectural openings.",
-    image: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=85",
-    tag: "Bespoke Drapes"
+    id: "roller-eco-blackout",
+    title: "Roller Eco Blackout",
+    tagline: "Complete blackout protection",
+    image: "/images/solutions/roller-eco-blackout.jpg"
   }
 ];
 
