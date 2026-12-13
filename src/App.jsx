@@ -6,6 +6,7 @@ import Introduction from './components/Introduction';
 import CurtainCollection from './components/CurtainCollection';
 import RecentWorkMarquee from './components/RecentWorkMarquee';
 import ModernBlinds from './components/ModernBlinds';
+import IdealFor from './components/IdealFor';
 import WhyChooseUs from './components/WhyChooseUs';
 import VisualExperience from './components/VisualExperience';
 import Process from './components/Process';
@@ -187,6 +188,9 @@ function App() {
 
         {/* Modern Blinds & Automated Shading Solutions (Stacked landscape banners) */}
         <ModernBlinds onSelectSolution={(id) => navigateToCollection(id)} />
+
+        {/* Spaces We Serve — Ideal For Section */}
+        <IdealFor onSelectSpace={() => scrollToConsultation()} />
 
         {/* Why Choose Cochin Decor — Stacking Cards with Title & Subtitle only */}
         <WhyChooseUs onBookConsultation={() => scrollToConsultation()} />
