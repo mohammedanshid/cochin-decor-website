@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { motion, useInView } from 'framer-motion';
+import { CheckSquare } from 'lucide-react';
 
 function AnimatedCounter({ target, suffix = '', duration = 1800 }) {
   const [count, setCount] = useState(0);
@@ -55,6 +56,16 @@ export default function Introduction() {
     },
   ];
 
+  const whyChoosePoints = [
+    'Customized Designs',
+    'Premium Materials',
+    'Modern Styles',
+    'Expert Installation',
+    'Smart Light Control',
+    'Smooth Finishing',
+    'Long Lasting Quality',
+  ];
+
   return (
     <section id="about" className="py-24 sm:py-32 bg-[#14110F] text-[#FFFFFF] relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-16">
@@ -89,16 +100,45 @@ export default function Introduction() {
               </span>
             </motion.h2>
 
-            {/* Narrative Description tailored for Cochin Decor */}
-            <motion.p
+            {/* Narrative Paragraphs matching Cochin Decor Company Profile */}
+            <motion.div
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: '-50px' }}
               transition={{ duration: 0.7, delay: 0.2 }}
-              className="text-sm sm:text-base md:text-[17px] text-[#C4BCB5] leading-relaxed font-light max-w-xl mb-10"
+              className="space-y-4 text-sm sm:text-base md:text-[16px] text-[#C4BCB5] leading-relaxed font-light max-w-2xl mb-8"
             >
-              Cochin Decor is a Kerala bespoke curtain and window furnishing studio specializing in luxury draperies, European fabrics, and motorized light control. We select textiles with you in your home, calculate how every fold and wave will fall before anything is tailored, and our master technicians manage your installation from laser measurement to the final perfect drape.
-            </motion.p>
+              <p>
+                For over a decade, Cochin Decor has stood at the forefront of the window furnishing industry, delivering an extensive range of premium Zebra, roller, and Roman blinds alongside bespoke fabric curtains. We take pride in our end-to-end expertise, directly importing high-quality fabrics to fuel our state-of-the-art production facilities. This allows us to maintain uncompromising quality standards while offering competitive pricing for both commercial and residential projects.
+              </p>
+              <p>
+                Our journey of over ten years has been defined by customer satisfaction, driven by a robust team of over fifty skilled professionals. We have successfully expanded our footprint across Kerala and into Karnataka, earning the trust of major hospital chains and prominent builders. At Cochin Decor, we do not just furnish windows; we deliver reliable, long-lasting solutions designed to elevate every space.
+              </p>
+            </motion.div>
+
+            {/* Why Choose Us Checklist Points */}
+            <motion.div
+              initial={{ opacity: 0, y: 15 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: '-40px' }}
+              transition={{ duration: 0.6, delay: 0.25 }}
+              className="mb-9"
+            >
+              <h3 className="font-serif text-xl sm:text-2xl text-[#C5A880] font-normal mb-4">
+                Why Choose Us
+              </h3>
+              <div className="grid grid-cols-2 sm:grid-cols-3 gap-x-4 gap-y-3">
+                {whyChoosePoints.map((point) => (
+                  <div
+                    key={point}
+                    className="flex items-center space-x-2 text-xs sm:text-sm text-[#EAE5E0] font-light"
+                  >
+                    <CheckSquare className="w-4 h-4 text-[#C5A880] shrink-0" />
+                    <span>{point}</span>
+                  </div>
+                ))}
+              </div>
+            </motion.div>
 
             {/* Minimal Hairline Divider */}
             <div className="w-full h-[1px] bg-[#2D2622] mb-8 sm:mb-10" />
