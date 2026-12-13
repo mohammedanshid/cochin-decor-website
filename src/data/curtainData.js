@@ -15,26 +15,6 @@ export const BRAND = {
 
 export const CURTAIN_COLLECTIONS = [
   {
-    id: "ripple-curtains",
-    title: "Ripple Curtains",
-    category: "CURTAIN SOLUTIONS",
-    tagline: "Smooth flowing appearance",
-    description: "Smooth flowing appearance with continuous uniform wave folds that drape cleanly from ceiling to floor.",
-    details: "Our Ripple Curtains glide on a precision carrier cord track to form effortless, sculptural S-fold waves from top to bottom. Engineered for expansive windows and coastal Kerala villas seeking seamless architectural flow.",
-    image: "/images/catalog/ripple-curtains.jpg",
-    features: ["Uniform S-Fold Waves", "Smooth Gliding Track", "Architectural Drape"]
-  },
-  {
-    id: "m-track-curtains",
-    title: "M Track Curtains",
-    category: "CURTAIN SOLUTIONS",
-    tagline: "Seamless modern movement",
-    description: "Seamless modern movement crafted for heavy drapery and dual-layer sheer combinations.",
-    details: "Built around whisper-quiet heavy-duty M Track channels with precision-spaced runners, delivering smooth, silent manual or motorized operation and clean tailored pleats.",
-    image: "/images/catalog/m-track-curtains.jpg",
-    features: ["Heavy-Duty M Track", "Silent Dual-Layer Glide", "Weighted Floor-Length Hem"]
-  },
-  {
     id: "roman-blinds",
     title: "Roman Blinds",
     category: "MODERN BLINDS",
@@ -93,6 +73,26 @@ export const CURTAIN_COLLECTIONS = [
     details: "Sustainably sourced basswood slats kiln-dried and UV-lacquered to resist humidity warping. Coordinates effortlessly with teak interiors, timber joinery, and brass hardware.",
     image: "/images/catalog/wooden-blinds.jpg",
     features: ["Kiln-Dried Timber Slats", "UV Moisture Shield", "Matched Valance Fascia"]
+  },
+  {
+    id: "ripple-curtains",
+    title: "Ripple Curtains",
+    category: "CURTAIN SOLUTIONS",
+    tagline: "Smooth flowing appearance",
+    description: "Smooth flowing appearance with continuous uniform wave folds that drape cleanly from ceiling to floor.",
+    details: "Our Ripple Curtains glide on a precision carrier cord track to form effortless, sculptural S-fold waves from top to bottom. Engineered for expansive windows and coastal Kerala villas seeking seamless architectural flow.",
+    image: "/images/catalog/ripple-curtains.jpg",
+    features: ["Uniform S-Fold Waves", "Smooth Gliding Track", "Architectural Drape"]
+  },
+  {
+    id: "m-track-curtains",
+    title: "M Track Curtains",
+    category: "CURTAIN SOLUTIONS",
+    tagline: "Seamless modern movement",
+    description: "Seamless modern movement crafted for heavy drapery and dual-layer sheer combinations.",
+    details: "Built around whisper-quiet heavy-duty M Track channels with precision-spaced runners, delivering smooth, silent manual or motorized operation and clean tailored pleats.",
+    image: "/images/catalog/m-track-curtains.jpg",
+    features: ["Heavy-Duty M Track", "Silent Dual-Layer Glide", "Weighted Floor-Length Hem"]
   },
   {
     id: "automated-curtains",
