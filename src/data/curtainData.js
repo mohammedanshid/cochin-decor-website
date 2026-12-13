@@ -4,6 +4,7 @@ export const BRAND = {
   positioning: "Premium Custom Curtains & Window Furnishings",
   phone: "+91 7902797037",
   phoneRaw: "+917902797037",
+  whatsapp: "917902797037",
   email: "tocochindecor@gmail.com",
   location: "Kochi, Kerala, India",
   serviceArea: "All districts across Kerala including Kochi, Trivandrum, Kozhikode, Thrissur & Kottayam",
@@ -14,76 +15,84 @@ export const BRAND = {
 
 export const CURTAIN_COLLECTIONS = [
   {
-    id: "sheer-curtains",
-    title: "SHEER CURTAINS",
-    tagline: "Natural Daylight & Subtle Privacy",
-    description: "Soft, elegant fabrics that gently filter natural sunlight while maintaining an airy and welcoming atmosphere.",
-    details: "Crafted from fine European voiles, organic linen blends, and light-diffusing weaves, our sheer curtains temper Kerala's tropical glare into a warm, gentle glow while preserving daytime confidentiality.",
-    image: "https://images.unsplash.com/photo-1619096897137-e5f01babdee7?auto=format&fit=crop&w=1200&q=85",
-    features: ["Sunlight Diffusion", "Breezy Air Flow", "UV Fabric Protection"]
+    id: "ripple-curtains",
+    title: "Ripple Curtains",
+    category: "CURTAIN SOLUTIONS",
+    tagline: "Smooth flowing appearance",
+    description: "Smooth flowing appearance with continuous uniform wave folds that drape cleanly from ceiling to floor.",
+    details: "Our Ripple Curtains glide on a precision carrier cord track to form effortless, sculptural S-fold waves from top to bottom. Engineered for expansive windows and coastal Kerala villas seeking seamless architectural flow.",
+    image: "/images/catalog/ripple-curtains.jpg",
+    features: ["Uniform S-Fold Waves", "Smooth Gliding Track", "Architectural Drape"]
   },
   {
-    id: "blackout-curtains",
-    title: "BLACKOUT CURTAINS",
-    tagline: "Total Light Blockout & Acoustic Solace",
-    description: "Designed to create privacy and a more restful atmosphere by limiting incoming light.",
-    details: "Engineered with multi-pass thermal weaving and blackout linings that shield interiors from Kerala's intense afternoon sun, lower air-conditioning heat loads, and create hotel-grade darkness for restful sleep.",
-    image: "https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=1200&q=85",
-    features: ["100% Light Blockout", "Thermal Insulation", "Acoustic Dampening"]
+    id: "m-track-curtains",
+    title: "M Track Curtains",
+    category: "CURTAIN SOLUTIONS",
+    tagline: "Seamless modern movement",
+    description: "Seamless modern movement crafted for heavy drapery and dual-layer sheer combinations.",
+    details: "Built around whisper-quiet heavy-duty M Track channels with precision-spaced runners, delivering smooth, silent manual or motorized operation and clean tailored pleats.",
+    image: "/images/catalog/m-track-curtains.jpg",
+    features: ["Heavy-Duty M Track", "Silent Dual-Layer Glide", "Weighted Floor-Length Hem"]
   },
   {
-    id: "eyelet-curtains",
-    title: "EYELET CURTAINS",
-    tagline: "Effortless Modern Hanging",
-    description: "Contemporary curtain styling with clean folds and a modern, effortless finish.",
-    details: "Featuring precision metal grommets in brushed brass, matte black, and stainless finishes. Eyelet curtains glide smoothly along designer rods, creating structured, even cylindrical pleats ideal for casual and modern spaces.",
-    image: "https://images.unsplash.com/photo-1615471618985-97108e2ba478?auto=format&fit=crop&w=1200&q=85",
-    features: ["Clean Deep Folds", "Smooth Gliding", "Contemporary Hardware"]
+    id: "roman-blinds",
+    title: "Roman Blinds",
+    category: "MODERN BLINDS",
+    tagline: "Elegant soft fold styling",
+    description: "Elegant soft fold styling that stacks into crisp horizontal tailored fabric cascades.",
+    details: "Hand-tailored from fine textured linens and blackout-backed weaves, our Roman Blinds fold neatly upward into structured pleats while offering plush warmth and compact daylight control.",
+    image: "/images/catalog/roman-blinds.jpg",
+    features: ["Soft Tailored Cascades", "Concealed Headrail", "Custom Fabric Lining"]
   },
   {
-    id: "pleated-curtains",
-    title: "PLEATED CURTAINS",
-    tagline: "Artisanal Pinch, French & Box Pleats",
-    description: "Timeless pleated styling that brings refined elegance and beautiful structure to your windows.",
-    details: "Hand-pinched by master craftsmen to deliver permanent architectural drapery. Available in double-pinch, triple-pinch, and goblet pleats that fall into impeccable vertical lines from ceiling to floor.",
-    image: "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1200&q=85",
-    features: ["Handcrafted Pleats", "Structured Drape", "Classic Elegance"]
+    id: "roller-blinds",
+    title: "Roller Blinds",
+    category: "MODERN BLINDS",
+    tagline: "Minimal modern light control",
+    description: "Minimal modern light control with a clean, flush roll-up silhouette for contemporary interiors.",
+    details: "Engineered with precision aluminum roller tubes and UV-filtering sunscreen or full blackout fabrics, Roller Blinds deliver clutter-free framing and effortless glare reduction.",
+    image: "/images/catalog/roller-blinds.jpg",
+    features: ["Minimalist Profile", "Sunscreen & Blackout Fabrics", "Smooth Clutch Drive"]
   },
   {
-    id: "wave-curtains",
-    title: "WAVE CURTAINS",
-    tagline: "Fluid S-Fold Architectural Styling",
-    description: "Beautifully flowing wave folds that create a clean, uniform, contemporary appearance.",
-    details: "The gold standard for contemporary Kerala architecture and high ceilings. Continuous fluid S-waves create a relaxed yet ultra-sleek silhouette, stacking neatly when opened to maximize panoramic views.",
-    image: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85",
-    features: ["Uniform S-Fold Wave", "Slim Track Profile", "Uninterrupted Views"]
+    id: "zebra-blinds",
+    title: "Zebra Blinds",
+    category: "MODERN BLINDS",
+    tagline: "Stylish layered privacy",
+    description: "Stylish layered privacy combining alternating sheer and opaque bands in one sleek blind.",
+    details: "Dual-layer horizontal stripes slide past each other with a gentle pull to shift smoothly between sunlit daytime clarity, soft filtered privacy, and full evening enclosure.",
+    image: "/images/catalog/zebra-blinds.jpg",
+    features: ["Dual Sheer & Dimout Bands", "Instant Privacy Shift", "Sleek Cassette Header"]
   },
   {
-    id: "layered-curtains",
-    title: "LAYERED CURTAINS",
-    tagline: "Dual Track Versatility & Luxury Depth",
-    description: "Combine sheer and heavier fabrics to enjoy flexible light control, privacy, and visual depth.",
-    details: "Our signature dual-track installation combines an ethereal front sheer for luminous mornings with a plush blackout or dim-out drapery behind for complete evening seclusion and rich dimensional presence.",
-    image: "https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e?auto=format&fit=crop&w=1200&q=85",
-    features: ["Dual Track System", "Day & Night Balance", "Rich Layered Depth"]
+    id: "venetian-blinds",
+    title: "Venetian Blinds",
+    category: "MODERN BLINDS",
+    tagline: "Classic adjustable light control",
+    description: "Classic adjustable light control with precision tilting slats to angle daylight across any room.",
+    details: "Tilt crisp horizontal slats to redirect harsh afternoon sun upward while preserving natural breeze and outdoor views. Durable, moisture-resilient finishes built for Kerala climates.",
+    image: "/images/catalog/venetian-blinds.jpg",
+    features: ["180° Slat Tilt Control", "Easy-Clean Slat Finish", "Precision Wand & Cord"]
   },
   {
-    id: "designer-curtains",
-    title: "DESIGNER CURTAINS",
-    tagline: "Curated Textures, Jacquards & Linens",
-    description: "Distinctive fabrics, textures, and styles tailored to complement your personal interior aesthetic.",
-    details: "Sourced from premier textile houses worldwide. Explore heavy textured slub linens, raw silk finishes, intricate damasks, and geometric jacquards selected specifically to withstand Kerala's coastal climate without fading.",
-    image: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1200&q=85",
-    features: ["Curated European Mills", "High UV Resistance", "Tailored Motifs"]
+    id: "honeycomb-blinds",
+    title: "Honeycomb Blinds",
+    category: "MODERN BLINDS",
+    tagline: "Smart insulation design",
+    description: "Smart insulation design featuring cellular air pockets that regulate heat and soften glare.",
+    details: "The architectural hexagonal cellular structure traps air inside each pleat, significantly reducing tropical solar heat gain, lowering cooling energy costs, and dampening exterior noise.",
+    image: "/images/catalog/honeycomb-blinds.jpg",
+    features: ["Thermal Cellular Core", "Acoustic Dampening", "Top-Down / Bottom-Up"]
   },
   {
-    id: "custom-made-curtains",
-    title: "CUSTOM-MADE CURTAINS",
-    tagline: "Bespoke Millimeter Tailoring",
-    description: "Made to complement your windows with carefully selected fabrics, precise measurements, and tailored finishing.",
-    details: "Every window is surveyed on-site using laser precision. From customized header styles and weighted corner hems to double-turn side seams, every drape is crafted to kiss the floor with millimeter perfection.",
-    image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
-    features: ["Laser-Accurate Survey", "Weighted Bottom Hems", "Bespoke Drop Length"]
+    id: "wooden-blinds",
+    title: "Wooden Blinds",
+    category: "MODERN BLINDS",
+    tagline: "Natural premium finish",
+    description: "Natural premium finish crafted from seasoned hardwood slats with warm architectural grain.",
+    details: "Sustainably sourced basswood slats kiln-dried and UV-lacquered to resist humidity warping. Coordinates effortlessly with teak interiors, timber joinery, and brass hardware.",
+    image: "/images/catalog/wooden-blinds.jpg",
+    features: ["Kiln-Dried Timber Slats", "UV Moisture Shield", "Matched Valance Fascia"]
   }
 ];
 

@@ -88,7 +88,7 @@ export default function CurtainCollection({ onEnquireStyle, onNavigateToCollecti
                 }`}
               >
                 {/* Image Container with Consistent Aspect Ratio */}
-                <div className="relative aspect-[4/3] sm:aspect-[3/4] w-full overflow-hidden bg-[#F0F0EE]">
+                <div className="relative aspect-[4/5] sm:aspect-[3/4] w-full overflow-hidden bg-[#F0F0EE]">
                   <img
                     src={curtain.image}
                     alt={curtain.title}

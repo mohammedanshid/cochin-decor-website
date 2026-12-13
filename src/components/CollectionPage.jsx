@@ -18,9 +18,8 @@ export default function CollectionPage({ onBackToHome, onEnquireStyle }) {
 
   const filterOptions = [
     'ALL',
-    'LIGHT CONTROL',
-    'HEADER STYLES',
-    'CUSTOM & LUXURY',
+    'CURTAIN SOLUTIONS',
+    'MODERN BLINDS',
   ];
 
   const filteredCollections = CURTAIN_COLLECTIONS.filter((curtain) => {
