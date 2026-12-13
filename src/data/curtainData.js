@@ -142,28 +142,36 @@ export const BLINDS_SOLUTIONS = [
     id: "automated-curtains",
     title: "Automated Curtains",
     tagline: "Smart motorized control",
-    image: "/images/solutions/automated-curtains.jpg"
+    image: "/images/solutions/automated-curtains.jpg",
+    badgeSide: "right",
+    badgeTheme: "light"
   },
   {
     number: "02",
     id: "pvc-outdoor-blinds",
     title: "PVC Outdoor Blinds",
     tagline: "Weather resistant outdoor coverage",
-    image: "/images/solutions/pvc-outdoor-blinds.jpg"
+    image: "/images/solutions/pvc-outdoor-blinds.jpg",
+    badgeSide: "left",
+    badgeTheme: "dark"
   },
   {
     number: "03",
     id: "hospital-curtains",
     title: "Hospital Curtains",
     tagline: "Professional privacy solutions",
-    image: "/images/solutions/hospital-curtains.jpg"
+    image: "/images/solutions/hospital-curtains.jpg",
+    badgeSide: "right",
+    badgeTheme: "light"
   },
   {
     number: "04",
     id: "roller-eco-blackout",
     title: "Roller Eco Blackout",
     tagline: "Complete blackout protection",
-    image: "/images/solutions/roller-eco-blackout.jpg"
+    image: "/images/solutions/roller-eco-blackout.jpg",
+    badgeSide: "left",
+    badgeTheme: "dark"
   }
 ];
 

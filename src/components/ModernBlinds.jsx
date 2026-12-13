@@ -45,28 +45,55 @@ export default function ModernBlinds({ onSelectSolution }) {
 
         {/*
           ONE-UNDER-ONE STACKED LANDSCAPE BANNERS
-          Matches exact brochure layout & image proportions with black name badge;
+          Clean high-res photography with alternating white/black name badges;
           clicking any banner redirects straight to the Curtain Collection page.
         */}
         <div className="max-w-5xl mx-auto flex flex-col space-y-3 sm:space-y-5">
-          {BLINDS_SOLUTIONS.map((item, index) => (
-            <motion.div
-              key={item.id}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: '-40px' }}
-              transition={{ duration: 0.5, delay: index * 0.08 }}
-              onClick={() => onSelectSolution && onSelectSolution(item.id)}
-              className="group relative w-full overflow-hidden border border-[#EAEAEA] hover:border-[#111111] hover:shadow-xl transition-all duration-300 cursor-pointer bg-[#F8F8F6]"
-            >
-              <img
-                src={item.image}
-                alt={`${item.title} - ${item.tagline}`}
-                className="w-full h-auto block object-cover transition-transform duration-700 ease-out group-hover:scale-[1.015]"
-                loading="lazy"
-              />
-            </motion.div>
-          ))}
+          {BLINDS_SOLUTIONS.map((item, index) => {
+            const isLightBadge = item.badgeTheme === 'light';
+            const isRightBadge = item.badgeSide === 'right';
+
+            return (
+              <motion.div
+                key={item.id}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: '-40px' }}
+                transition={{ duration: 0.5, delay: index * 0.08 }}
+                onClick={() => onSelectSolution && onSelectSolution(item.id)}
+                className="group relative w-full overflow-hidden border border-[#EAEAEA] hover:border-[#111111] hover:shadow-xl transition-all duration-300 cursor-pointer bg-[#F8F8F6]"
+              >
+                <img
+                  src={item.image}
+                  alt={`${item.title} - ${item.tagline}`}
+                  className="w-full h-auto block object-cover transition-transform duration-700 ease-out group-hover:scale-[1.015]"
+                  loading="lazy"
+                />
+
+                {/* Alternating White/Black Name Badge matching Reference */}
+                <div
+                  className={`absolute top-[20%] sm:top-[23%] z-10 px-3.5 py-1.5 sm:px-8 sm:py-3.5 md:px-10 md:py-4 min-w-[160px] max-w-[52%] sm:max-w-none sm:min-w-[290px] md:min-w-[350px] shadow-lg transition-transform duration-300 ${
+                    isRightBadge ? 'right-0 text-right' : 'left-0 text-left'
+                  } ${
+                    isLightBadge
+                      ? 'bg-white text-[#111111]'
+                      : 'bg-[#111111] text-white'
+                  }`}
+                >
+                  <div className="text-xs sm:text-lg md:text-[22px] font-medium tracking-tight leading-tight">
+                    {item.title}
+                  </div>
+                  <div
+                    className={`text-[9px] sm:text-xs md:text-sm font-normal mt-0.5 leading-snug ${
+                      isLightBadge ? 'text-[#444444]' : 'text-white/85'
+                    }`}
+                  >
+                    {item.tagline}
+                  </div>
+                </div>
+              </motion.div>
+            );
+          })}
         </div>
 
       </div>
