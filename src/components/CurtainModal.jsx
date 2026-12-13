@@ -6,6 +6,8 @@ import { BRAND } from '../data/curtainData';
 export default function CurtainModal({ curtain, isOpen, onClose, onEnquire }) {
   if (!isOpen || !curtain) return null;
 
+  const isWideBanner = curtain.image?.includes('/images/solutions/');
+
   const handleWhatsAppDirect = () => {
     const text = encodeURIComponent(
       `Hello Cochin Decor, I am interested in your ${curtain.title} collection for my home. Please share fabric options and consultation details.`
@@ -57,19 +59,33 @@ export default function CurtainModal({ curtain, isOpen, onClose, onEnquire }) {
               </button>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2">
+            <div className={isWideBanner ? 'flex flex-col' : 'grid grid-cols-1 md:grid-cols-2'}>
               {/* Image Side */}
-              <div className="relative h-56 sm:h-72 md:h-full md:min-h-[360px] bg-[#F8F8F6]">
-                <img
-                  src={curtain.image}
-                  alt={curtain.title}
-                  className="w-full h-full object-cover object-center"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent md:hidden" />
-                <div className="absolute bottom-3 left-4 text-white text-[11px] font-mono uppercase tracking-widest md:hidden">
-                  {BRAND.name} · KERALA
+              {isWideBanner ? (
+                <div className="relative w-full bg-[#111111] overflow-hidden">
+                  <img
+                    src={curtain.image}
+                    alt={curtain.title}
+                    className="w-full h-auto block object-cover"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-black/25 pointer-events-none" />
+                  <div className="absolute bottom-2.5 left-4 sm:left-6 text-white text-[10px] sm:text-[11px] font-mono uppercase tracking-widest">
+                    {BRAND.name} · KERALA
+                  </div>
                 </div>
-              </div>
+              ) : (
+                <div className="relative h-56 sm:h-72 md:h-full md:min-h-[360px] bg-[#F8F8F6]">
+                  <img
+                    src={curtain.image}
+                    alt={curtain.title}
+                    className="w-full h-full object-cover object-center"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent md:hidden" />
+                  <div className="absolute bottom-3 left-4 text-white text-[11px] font-mono uppercase tracking-widest md:hidden">
+                    {BRAND.name} · KERALA
+                  </div>
+                </div>
+              )}
 
               {/* Content Side */}
               <div className="p-5 sm:p-7 md:p-8 flex flex-col justify-between">

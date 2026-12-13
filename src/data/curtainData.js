@@ -101,7 +101,8 @@ export const CURTAIN_COLLECTIONS = [
     tagline: "Smart motorized control",
     description: "Smart motorized control engineered for effortless operation via remote, wall switch, or smart home automation.",
     details: "Whisper-quiet motorized track systems integrated with handheld remotes, smartphone apps, Alexa, Google Home, and Apple HomeKit. Ideal for tall living room openings, floor-to-ceiling panes, and master suites.",
-    image: "/images/catalog/automated-curtains.jpg",
+    image: "/images/solutions/automated-curtains.jpg",
+    imageFocus: "object-right",
     features: ["Whisper-Quiet Motor", "Remote & App Control", "Smart Home Integration"]
   },
   {
@@ -111,7 +112,8 @@ export const CURTAIN_COLLECTIONS = [
     tagline: "Weather resistant outdoor coverage",
     description: "Weather resistant outdoor coverage protecting balconies, patios, and sit-outs from monsoon rain and harsh glare.",
     details: "Built from heavy-duty architectural PVC weave with stainless anchorage and wind-resistant guide channels. Shields outdoor seating and verandas against heavy Kerala monsoon rain, tropical heat, and dust while maintaining airflow.",
-    image: "/images/catalog/pvc-outdoor-blinds.jpg",
+    image: "/images/solutions/pvc-outdoor-blinds.jpg",
+    imageFocus: "object-left",
     features: ["All-Weather Monsoon Shield", "UV Fade Resistant Weave", "Heavy-Duty Pulley System"]
   },
   {
@@ -121,7 +123,8 @@ export const CURTAIN_COLLECTIONS = [
     tagline: "Professional privacy solutions",
     description: "Professional privacy solutions featuring antibacterial cubicle fabrics and integral ventilation mesh headers.",
     details: "Medical-grade flame-retardant and antimicrobial cubicle drapery suspended from curved aluminum ceiling tracks. Engineered with breathable top mesh to preserve air-conditioning circulation and sprinkler compliance across wards.",
-    image: "/images/catalog/hospital-curtains.jpg",
+    image: "/images/solutions/hospital-curtains.jpg",
+    imageFocus: "object-right",
     features: ["Antimicrobial Medical Fabric", "Breathable Top Mesh", "Curved Ceiling Track"]
   },
   {
@@ -131,7 +134,8 @@ export const CURTAIN_COLLECTIONS = [
     tagline: "Complete blackout protection",
     description: "Complete blackout protection combining eco-certified opaque fabric with an energy-saving thermal backing.",
     details: "High-density blackout roller fabric blocks 100% of external light while significantly reducing solar heat gain. Clean weighted bottom bar and durable clutch chain ensure crisp alignment for bedrooms and media rooms.",
-    image: "/images/catalog/roller-eco-blackout.jpg",
+    image: "/images/solutions/roller-eco-blackout.jpg",
+    imageFocus: "object-left",
     features: ["100% Light Blockout", "Eco-Certified Thermal Backing", "Weighted Bottom Rail"]
   }
 ];

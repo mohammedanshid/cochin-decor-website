@@ -141,7 +141,7 @@ export default function CollectionPage({ initialSelectedId = null, onBackToHome,
                   <img
                     src={curtain.image}
                     alt={curtain.title}
-                    className="w-full h-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105"
+                    className={`w-full h-full object-cover ${curtain.imageFocus || 'object-center'} transition-transform duration-700 ease-out group-hover:scale-105`}
                     loading="lazy"
                   />
                   
