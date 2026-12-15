@@ -61,8 +61,8 @@ function SpaceMarqueeCard({ space, imageSide = 'left', onSelectSpace }) {
 
   const imageFrame = (
     <div
-      className={`shrink-0 w-[124px] sm:w-[170px] aspect-[4/3] bg-white p-1.5 rounded-xl sm:rounded-2xl shadow-[0_10px_25px_rgba(0,0,0,0.35)] -my-2 sm:-my-3 transition-transform duration-500 ease-out group-hover:scale-[1.03] ${
-        isRightImage ? '-mr-5 sm:-mr-7 order-3' : '-ml-5 sm:-ml-7 order-1'
+      className={`shrink-0 w-[124px] sm:w-[170px] aspect-[4/3] bg-white p-1.5 rounded-xl sm:rounded-2xl shadow-[0_10px_25px_rgba(0,0,0,0.35)] -my-1.5 sm:-my-2.5 transition-transform duration-500 ease-out group-hover:scale-[1.03] ${
+        isRightImage ? '-mr-4 sm:-mr-5 order-3' : '-ml-4 sm:-ml-5 order-1'
       }`}
     >
       <div className="w-full h-full overflow-hidden rounded-lg sm:rounded-xl bg-[#EAEAEA]">
@@ -78,7 +78,7 @@ function SpaceMarqueeCard({ space, imageSide = 'left', onSelectSpace }) {
 
   const dashedDivider = (
     <div
-      className={`order-2 self-stretch my-1 border-dashed border-white/25 mx-3 sm:mx-4 shrink-0 ${
+      className={`order-2 self-stretch my-1 border-dashed border-white/25 mx-2.5 sm:mx-4 shrink-0 ${
         isRightImage ? 'border-r' : 'border-l'
       }`}
     />
@@ -86,7 +86,7 @@ function SpaceMarqueeCard({ space, imageSide = 'left', onSelectSpace }) {
 
   const contentBlock = (
     <div className={`flex-1 min-w-0 py-0.5 ${isRightImage ? 'order-1 pr-1' : 'order-3 pl-1'}`}>
-      <span className="inline-block px-2.5 py-0.5 rounded-md bg-[#C5A880] text-[#111111] text-[9px] sm:text-[10px] font-semibold tracking-[0.14em] uppercase mb-1.5">
+      <span className="inline-block whitespace-nowrap px-2 py-0.5 rounded-md bg-[#C5A880] text-[#111111] text-[8.5px] sm:text-[10px] font-semibold tracking-[0.12em] uppercase mb-1.5">
         {space.number} · {space.tag}
       </span>
       <h3 className="font-serif text-base sm:text-xl text-white font-medium tracking-tight leading-tight group-hover:text-[#F5EFE6] transition-colors truncate">
@@ -99,12 +99,10 @@ function SpaceMarqueeCard({ space, imageSide = 'left', onSelectSpace }) {
   );
 
   return (
-    <div className={`shrink-0 ${isRightImage ? 'mr-8 sm:mr-12' : 'ml-5 mr-4 sm:ml-7 sm:mr-6'}`}>
+    <div className={`shrink-0 ${isRightImage ? 'pl-3 pr-4 sm:pl-4 sm:pr-5' : 'pl-4 pr-3 sm:pl-5 sm:pr-4'}`}>
       <div
         onClick={() => onSelectSpace && onSelectSpace(space.label)}
-        className={`group relative flex items-center w-[290px] sm:w-[400px] bg-[#111111] rounded-2xl p-3 sm:p-4 shadow-md hover:shadow-xl border border-[#24201D] hover:border-[#C5A880]/60 transition-all duration-300 cursor-pointer ${
-          isRightImage ? 'mr-5 sm:mr-7' : ''
-        }`}
+        className="group relative flex items-center w-[285px] sm:w-[390px] bg-[#111111] rounded-2xl p-3 sm:p-4 shadow-md hover:shadow-xl border border-[#24201D] hover:border-[#C5A880]/60 transition-all duration-300 cursor-pointer"
       >
         {imageFrame}
         {dashedDivider}
@@ -149,13 +147,13 @@ export default function IdealFor({ onSelectSpace }) {
       </div>
 
       {/* Dual Opposing Slow Horizontal Marquees */}
-      <div className="relative w-full space-y-5 sm:space-y-7">
+      <div className="relative w-full space-y-2 sm:space-y-3">
         {/* Soft Left & Right Edge Fades */}
         <div className="pointer-events-none absolute left-0 top-0 bottom-0 w-10 sm:w-24 bg-gradient-to-r from-[#F8F8F6] to-transparent z-20" />
         <div className="pointer-events-none absolute right-0 top-0 bottom-0 w-10 sm:w-24 bg-gradient-to-l from-[#F8F8F6] to-transparent z-20" />
 
         {/* Row 1: Moving Slowly to the Left */}
-        <div className="overflow-hidden py-3 sm:py-4">
+        <div className="overflow-hidden py-2 sm:py-3">
           <div className="animate-marquee-slow">
             {rowOneTrack.map((space, idx) => (
               <SpaceMarqueeCard
@@ -169,7 +167,7 @@ export default function IdealFor({ onSelectSpace }) {
         </div>
 
         {/* Row 2: Moving Slowly to the Right */}
-        <div className="overflow-hidden py-3 sm:py-4">
+        <div className="overflow-hidden py-2 sm:py-3">
           <div className="animate-marquee-slow-reverse">
             {rowTwoTrack.map((space, idx) => (
               <SpaceMarqueeCard
