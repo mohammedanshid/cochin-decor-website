@@ -89,6 +89,26 @@
   animation-play-state: paused;
 }
 
+.animate-marquee-slow {
+  display: flex;
+  width: max-content;
+  animation: marquee 58s linear infinite;
+}
+
+.animate-marquee-slow:hover {
+  animation-play-state: paused;
+}
+
+.animate-marquee-slow-reverse {
+  display: flex;
+  width: max-content;
+  animation: marquee-reverse 58s linear infinite;
+}
+
+.animate-marquee-slow-reverse:hover {
+  animation-play-state: paused;
+}
+
 /* Bulletproof hover state for What we tailor (ServicesGrid) */
 .service-card {
   background-color: #110D0B;
