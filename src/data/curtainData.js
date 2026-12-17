@@ -185,28 +185,28 @@ export const WHY_CHOOSE_US = [
     title: "EXCLUSIVE FABRIC COLLECTIONS",
     description: "Discover a world of premium textiles, carefully curated for Kerala's unique climate and aesthetic.",
     extended: "From pure Belgian linens to high-density blackout weaves, our curated materials withstand humidity, resist UV degradation, and maintain drape integrity for decades.",
-    image: "https://images.unsplash.com/photo-1584589167171-541ce45f1eea?auto=format&fit=crop&w=1000&q=85"
+    image: "/images/features/feature-01.jpg"
   },
   {
     number: "02",
     title: "IN-HOME FABRIC SELECTION",
     description: "Our experts bring the showroom to you, helping you select the perfect fabric, colour, and style in your own space.",
     extended: "See colors and textures under your home's actual daylight and ambient lighting conditions, alongside your furniture, wall paints, and flooring.",
-    image: "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=1000&q=85"
+    image: "/images/features/feature-02.jpg"
   },
   {
     number: "03",
     title: "FLAWLESS INSTALLATION",
     description: "Experience meticulous, professional fitting that guarantees seamless operation and a refined finish.",
     extended: "Our master technicians use heavy-duty architectural tracks, concealed mounting brackets, and laser-guided leveling so your curtains glide with zero resistance.",
-    image: "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1000&q=85"
+    image: "/images/features/feature-03.jpg"
   },
   {
     number: "04",
     title: "7-YEAR ASSURANCE",
     description: "Confidence in every detail, backed by our comprehensive warranty for lasting peace of mind.",
     extended: "We stand behind our craftsmanship. Every custom track, motor, and stitched drape is supported by Cochin Decor's 7-year service guarantee across Kerala.",
-    image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=85",
+    image: "/images/features/feature-04.jpg",
     badge: "7-YEAR COMPREHENSIVE WARRANTY"
   }
 ];
