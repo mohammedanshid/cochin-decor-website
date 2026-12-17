@@ -174,8 +174,8 @@ export default function Introduction() {
           >
             <div className="relative w-full aspect-[4/5] sm:aspect-[3/4] lg:aspect-[4/5] rounded-2xl overflow-hidden shadow-2xl border border-white/10 group">
               <img
-                src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1200&q=85"
-                alt="Luxury living room featuring tailored floor-to-ceiling drapes and warm ambient lighting"
+                src="/images/about-curtains.jpg"
+                alt="Sunlit living room featuring floor-to-ceiling sheer ivory linen curtains"
                 className="w-full h-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105"
                 loading="lazy"
               />
@@ -188,7 +188,7 @@ export default function Introduction() {
                   Crafted by Cochin Decor
                 </div>
                 <div className="text-xs text-white/90 font-serif font-light mt-0.5">
-                  Bespoke pinch pleat drapes in warm neutral weave
+                  Sheer ivory linen drapes tailored for soft natural daylight
                 </div>
               </div>
             </div>
