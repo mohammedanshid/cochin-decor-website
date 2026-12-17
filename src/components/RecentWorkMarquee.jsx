@@ -2,40 +2,44 @@ import React from 'react';
 
 const COMPLETED_PROJECTS = [
   {
-    title: 'Waterfront Villa Residence',
-    location: 'Marine Drive, Kochi',
-    category: 'Motorized Wave Sheers',
-    image: 'https://images.unsplash.com/photo-1619096897137-e5f01babdee7?auto=format&fit=crop&w=800&q=80',
+    title: 'Panampilly Villa',
+    subtitle: 'Ripple Wave Curtains',
+    image: '/images/catalog/ripple-curtains.jpg',
   },
   {
-    title: 'Contemporary Lakeview Manor',
-    location: 'Kumarakom, Kerala',
-    category: 'Belgian Linen Pinch Pleats',
-    image: 'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=80',
+    title: 'Kakkanad Residence',
+    subtitle: 'Sheer Linen Drapes',
+    image: '/images/about-curtains.jpg',
   },
   {
-    title: 'Minimalist Architectural Haven',
-    location: 'Kozhikode City',
-    category: 'Floor-to-Ceiling Blackout',
-    image: 'https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=800&q=80',
+    title: 'Kumarakom Manor',
+    subtitle: 'Double-Height Sheers',
+    image: '/images/spaces/villas.jpg',
   },
   {
-    title: 'Modern Glasshouse Residence',
-    location: 'Kowdiar, Trivandrum',
-    category: 'Designer Roller & Zebra Blinds',
-    image: 'https://images.unsplash.com/photo-1609423433459-a65b330ef5da?auto=format&fit=crop&w=800&q=80',
+    title: 'Fort Kochi Suite',
+    subtitle: 'Roman Fold Blinds',
+    image: '/images/catalog/roman-blinds.jpg',
   },
   {
-    title: 'Heritage Courtyard Residence',
-    location: 'Thrissur Town',
-    category: 'Natural Wood Venetian Blinds',
-    image: 'https://images.unsplash.com/photo-1674766325986-2c577ca1957e?auto=format&fit=crop&w=800&q=80',
+    title: 'Thrissur Courtyard',
+    subtitle: 'Wooden Slatted Blinds',
+    image: '/images/catalog/wooden-blinds.jpg',
   },
   {
-    title: 'Skyline Penthouse Suites',
-    location: 'Panampilly Nagar, Kochi',
-    category: 'Bespoke S-Fold Architectural Drapes',
-    image: 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80',
+    title: 'Calicut Penthouse',
+    subtitle: 'Layered Sheer & Blackout',
+    image: '/images/spaces/homes.jpg',
+  },
+  {
+    title: 'Trivandrum Studio',
+    subtitle: 'Zebra Privacy Blinds',
+    image: '/images/catalog/zebra-blinds.jpg',
+  },
+  {
+    title: 'Alleppey Resort',
+    subtitle: 'Hospitality Drapery',
+    image: '/images/spaces/hotels.jpg',
   },
 ];
 
@@ -60,35 +64,34 @@ export default function RecentWorkMarquee() {
         </p>
       </div>
 
-      {/* Infinite Automatic Sliding Carousel */}
+      {/* Infinite Automatic Sliding Portrait Card Carousel */}
       <div className="relative w-full overflow-hidden">
-        {/* Subtle Fade Edges */}
-        <div className="pointer-events-none absolute left-0 top-0 bottom-0 w-12 sm:w-24 bg-gradient-to-r from-[#F8F8F6] to-transparent z-10" />
-        <div className="pointer-events-none absolute right-0 top-0 bottom-0 w-12 sm:w-24 bg-gradient-to-l from-[#F8F8F6] to-transparent z-10" />
+        {/* Subtle Edge Fades */}
+        <div className="pointer-events-none absolute left-0 top-0 bottom-0 w-6 sm:w-16 bg-gradient-to-r from-[#F8F8F6] to-transparent z-10" />
+        <div className="pointer-events-none absolute right-0 top-0 bottom-0 w-6 sm:w-16 bg-gradient-to-l from-[#F8F8F6] to-transparent z-10" />
 
-        <div className="flex w-max space-x-4 sm:space-x-6 animate-marquee hover:[animation-play-state:paused] py-2">
+        <div className="animate-marquee py-2">
           {marqueeItems.map((project, idx) => (
             <div
-              key={idx}
-              className="w-[280px] sm:w-[360px] md:w-[400px] flex-shrink-0 bg-white border border-[#EAEAEA] group overflow-hidden shadow-xs hover:shadow-md transition-shadow duration-300"
+              key={`${project.title}-${idx}`}
+              className="w-[175px] sm:w-[215px] md:w-[240px] flex-shrink-0 mr-3.5 sm:mr-5 group"
             >
-              <div className="relative aspect-[16/10] overflow-hidden bg-[#EAEAEA]">
+              <div className="relative aspect-[3/4] rounded-xl sm:rounded-2xl overflow-hidden bg-[#EAEAEA] shadow-sm hover:shadow-xl transition-shadow duration-300">
                 <img
                   src={project.image}
-                  alt={project.title}
+                  alt={`${project.title} - ${project.subtitle}`}
                   className="w-full h-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105"
                   loading="lazy"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-60" />
-                <div className="absolute top-3 left-3 bg-black/80 backdrop-blur-xs px-2.5 py-1 text-[9px] uppercase tracking-widest text-[#C5A880] font-mono border border-white/10">
-                  {project.category}
-                </div>
-                <div className="absolute bottom-3 left-3 right-3 text-white">
-                  <div className="font-serif text-base sm:text-lg font-medium leading-tight">
+                {/* Clean Subtle Bottom Scrim for Minimal White Typography */}
+                <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/15 to-transparent" />
+
+                <div className="absolute bottom-3 left-3.5 right-3.5 text-white">
+                  <div className="text-sm sm:text-base font-medium leading-tight tracking-tight drop-shadow-xs">
                     {project.title}
                   </div>
-                  <div className="text-[11px] text-[#E0DBD5] font-light mt-0.5">
-                    {project.location}
+                  <div className="text-[9px] sm:text-[10px] uppercase tracking-[0.12em] text-white/85 font-normal mt-0.5">
+                    {project.subtitle}
                   </div>
                 </div>
               </div>
