@@ -70,7 +70,7 @@ export default function Introduction() {
     <section id="about" className="py-24 sm:py-32 bg-[#14110F] text-[#FFFFFF] relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-16">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
-          
+
           {/* Left Column: About Us Content matching Reference */}
           <div className="lg:col-span-7 flex flex-col justify-center">
             {/* Eyebrow */}
@@ -100,21 +100,16 @@ export default function Introduction() {
               </span>
             </motion.h2>
 
-            {/* Narrative Paragraphs matching Cochin Decor Company Profile */}
-            <motion.div
+            {/* Concise About Us Summary (5-6 lines) */}
+            <motion.p
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: '-50px' }}
               transition={{ duration: 0.7, delay: 0.2 }}
-              className="space-y-4 text-sm sm:text-base md:text-[16px] text-[#C4BCB5] leading-relaxed font-light max-w-2xl mb-8"
+              className="text-sm sm:text-base md:text-[16px] text-[#C4BCB5] leading-relaxed font-light max-w-xl mb-8"
             >
-              <p>
-                For over a decade, Cochin Decor has stood at the forefront of the window furnishing industry, delivering an extensive range of premium Zebra, roller, and Roman blinds alongside bespoke fabric curtains. We take pride in our end-to-end expertise, directly importing high-quality fabrics to fuel our state-of-the-art production facilities. This allows us to maintain uncompromising quality standards while offering competitive pricing for both commercial and residential projects.
-              </p>
-              <p>
-                Our journey of over ten years has been defined by customer satisfaction, driven by a robust team of over fifty skilled professionals. We have successfully expanded our footprint across Kerala and into Karnataka, earning the trust of major hospital chains and prominent builders. At Cochin Decor, we do not just furnish windows; we deliver reliable, long-lasting solutions designed to elevate every space.
-              </p>
-            </motion.div>
+              For over a decade, Cochin Decor has delivered premium Zebra, roller, and Roman blinds alongside bespoke fabric curtains. Backed by directly imported textiles, modern production facilities, and 50+ skilled professionals, we serve residences, hospitals, and builders across Kerala and Karnataka.
+            </motion.p>
 
             {/* Why Choose Us Checklist Points */}
             <motion.div
@@ -186,7 +181,7 @@ export default function Introduction() {
               />
               {/* Subtle architectural vignette overlay */}
               <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent opacity-60" />
-              
+
               {/* Refined corner watermark / hallmark */}
               <div className="absolute bottom-5 left-5 right-5 p-3.5 bg-black/40 backdrop-blur-md rounded-xl border border-white/15">
                 <div className="text-[10px] uppercase tracking-[0.22em] text-[#C5A880] font-sans">
