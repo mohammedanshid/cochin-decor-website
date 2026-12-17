@@ -16,13 +16,16 @@ import Consultation from './components/Consultation';
 import Footer from './components/Footer';
 import FloatingWhatsApp from './components/FloatingWhatsApp';
 import CollectionPage from './components/CollectionPage';
+import GalleryPage from './components/GalleryPage';
 
 function App() {
   const consultationRef = useRef(null);
   const [loadingProgress, setLoadingProgress] = useState(0);
   const [isLoaded, setIsLoaded] = useState(false);
   const [currentView, setCurrentView] = useState(() => {
-    return window.location.pathname.startsWith('/collection') ? 'collection' : 'home';
+    if (window.location.pathname.startsWith('/collection')) return 'collection';
+    if (window.location.pathname.startsWith('/gallery')) return 'gallery';
+    return 'home';
   });
   const [selectedCollectionId, setSelectedCollectionId] = useState(null);
 
@@ -35,9 +38,11 @@ function App() {
     const handlePopState = () => {
       if (window.location.pathname.startsWith('/collection')) {
         setCurrentView('collection');
+      } else if (window.location.pathname.startsWith('/gallery')) {
+        setCurrentView('gallery');
       } else {
         setCurrentView('home');
-        // When popping back from collection, redirect straight to #about to avoid redoing hero animation
+        // When popping back from subpages, redirect straight to #about to avoid redoing hero animation
         const scrollToAbout = () => {
           const target = document.querySelector('#about');
           if (target) {
@@ -61,6 +66,13 @@ function App() {
     setSelectedCollectionId(typeof selectedId === 'string' ? selectedId : null);
     window.history.pushState({}, '', '/collection');
     setCurrentView('collection');
+    window.scrollTo({ top: 0, behavior: 'instant' });
+  };
+
+  const navigateToGallery = () => {
+    setSelectedCollectionId(null);
+    window.history.pushState({}, '', '/gallery');
+    setCurrentView('gallery');
     window.scrollTo({ top: 0, behavior: 'instant' });
   };
 
@@ -120,7 +132,7 @@ function App() {
   }, []);
 
   const scrollToConsultation = (stylePreference = null) => {
-    if (currentView === 'collection') {
+    if (currentView === 'collection' || currentView === 'gallery') {
       navigateToHome('#contact');
       setTimeout(() => {
         if (stylePreference && consultationRef.current) {
@@ -157,6 +169,16 @@ function App() {
     );
   }
 
+  // Dedicated Gallery Page View
+  if (currentView === 'gallery') {
+    return (
+      <GalleryPage
+        onBackToHome={() => navigateToHome('#about')}
+        onBookConsultation={() => scrollToConsultation()}
+      />
+    );
+  }
+
   // Home Page View
   return (
     <div className="min-h-screen bg-white text-[#111111] font-sans selection:bg-[#111111] selection:text-white">
@@ -164,7 +186,11 @@ function App() {
       <Loader progress={loadingProgress} isLoaded={isLoaded} />
 
       {/* Floating Capsule Navbar matching Levanto reference */}
-      <FloatingNavbar onBookConsultation={() => scrollToConsultation()} />
+      <FloatingNavbar
+        onBookConsultation={() => scrollToConsultation()}
+        onNavigateCollection={() => navigateToCollection()}
+        onNavigateGallery={() => navigateToGallery()}
+      />
 
       <main>
         {/* Full Screen Interactive Canvas Scroll Hero */}
